@@ -1,0 +1,291 @@
+/* Simple Task Manager theme: light background, white cards, indigo accent. */
+
+.root {
+    -fx-font-size: 14px;
+    -fx-accent: #4f46e5;
+    -fx-focus-color: #6366f1;
+    -fx-faint-focus-color: #6366f122;
+}
+
+.app {
+    -fx-background-color: #f5f6fa;
+}
+
+.app-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e1b4b;
+}
+
+.summary {
+    -fx-text-fill: #6b7280;
+}
+
+/* ---------- Buttons ---------- */
+
+.button {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 8;
+    -fx-padding: 7 16;
+    -fx-text-fill: #1f2937;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #f3f4f6;
+}
+
+.button:pressed {
+    -fx-background-color: #e5e7eb;
+}
+
+.button:focused {
+    -fx-border-color: #6366f1;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.button.primary {
+    -fx-background-color: #4f46e5;
+    -fx-border-color: #4f46e5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.button.primary:hover {
+    -fx-background-color: #4338ca;
+    -fx-border-color: #4338ca;
+}
+
+.button.primary:focused {
+    -fx-border-color: #312e81;
+}
+
+.button.danger {
+    -fx-text-fill: #dc2626;
+}
+
+.button.danger:hover {
+    -fx-background-color: #fef2f2;
+    -fx-border-color: #fca5a5;
+}
+
+.button.danger-solid {
+    -fx-background-color: #dc2626;
+    -fx-border-color: #dc2626;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.button.danger-solid:hover {
+    -fx-background-color: #b91c1c;
+    -fx-border-color: #b91c1c;
+}
+
+/* ---------- Filter buttons (segmented control) ---------- */
+
+.segmented .toggle-button {
+    -fx-background-color: white;
+    -fx-background-radius: 0;
+    -fx-border-color: #d1d5db;
+    -fx-border-width: 1 0 1 1;
+    -fx-border-radius: 0;
+    -fx-padding: 7 14;
+    -fx-text-fill: #374151;
+    -fx-cursor: hand;
+}
+
+.segmented .toggle-button.first {
+    -fx-background-radius: 8 0 0 8;
+    -fx-border-radius: 8 0 0 8;
+}
+
+.segmented .toggle-button.last {
+    -fx-background-radius: 0 8 8 0;
+    -fx-border-radius: 0 8 8 0;
+    -fx-border-width: 1;
+}
+
+.segmented .toggle-button:hover {
+    -fx-background-color: #f3f4f6;
+}
+
+.segmented .toggle-button:selected {
+    -fx-background-color: #eef2ff;
+    -fx-text-fill: #4338ca;
+}
+
+/* ---------- Task list ---------- */
+
+.task-list {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-color: #e5e7eb;
+    -fx-border-radius: 12;
+    -fx-padding: 6;
+}
+
+.task-list:focused {
+    -fx-border-color: #c7d2fe;
+}
+
+.task-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-background-radius: 8;
+    -fx-padding: 10 12;
+}
+
+.task-list .list-cell:filled:hover {
+    -fx-background-color: #f9fafb;
+}
+
+.task-list .list-cell:filled:selected {
+    -fx-background-color: #eef2ff;
+}
+
+.task-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #111827;
+}
+
+.task-description {
+    -fx-font-size: 13px;
+    -fx-text-fill: #6b7280;
+}
+
+.task-cell:done .task-title {
+    -fx-text-fill: #9ca3af;
+}
+
+.task-cell:done .task-title .text {
+    -fx-strikethrough: true;
+}
+
+.task-cell:done .task-description {
+    -fx-text-fill: #b8bec8;
+}
+
+.task-cell .check-box {
+    -fx-font-size: 16px;
+}
+
+.placeholder {
+    -fx-font-size: 15px;
+    -fx-text-fill: #9ca3af;
+    -fx-text-alignment: center;
+}
+
+/* ---------- Check boxes ---------- */
+
+.check-box .box {
+    -fx-background-color: white;
+    -fx-background-radius: 5;
+    -fx-border-color: #9ca3af;
+    -fx-border-radius: 5;
+}
+
+.check-box:hover .box {
+    -fx-border-color: #6366f1;
+}
+
+.check-box:selected .box {
+    -fx-background-color: #4f46e5;
+    -fx-border-color: #4f46e5;
+}
+
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+/* ---------- Text inputs ---------- */
+
+.text-field,
+.text-area {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-border-color: #d1d5db;
+    -fx-border-radius: 8;
+    -fx-prompt-text-fill: #9ca3af;
+}
+
+.text-field {
+    -fx-padding: 8 10;
+}
+
+.text-area {
+    -fx-padding: 2;
+}
+
+.text-area .content {
+    -fx-background-color: white;
+    -fx-background-radius: 8;
+    -fx-padding: 6 8;
+}
+
+.text-field:focused,
+.text-area:focused {
+    -fx-border-color: #6366f1;
+}
+
+.text-field:invalid {
+    -fx-background-color: #fef2f2;
+    -fx-border-color: #dc2626;
+}
+
+.field-label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #374151;
+}
+
+.counter {
+    -fx-font-size: 12px;
+    -fx-text-fill: #9ca3af;
+}
+
+.error-text {
+    -fx-font-size: 13px;
+    -fx-text-fill: #dc2626;
+}
+
+/* ---------- Dialogs ---------- */
+
+.dialog-pane {
+    -fx-background-color: white;
+}
+
+.dialog-pane > .header-panel {
+    -fx-background-color: #f5f6fa;
+    -fx-border-color: transparent transparent #e5e7eb transparent;
+    -fx-padding: 18 24;
+}
+
+.dialog-pane > .header-panel .label {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1e1b4b;
+}
+
+.dialog-pane > .content {
+    -fx-padding: 18 24 8 24;
+}
+
+.dialog-pane > .button-bar > .container {
+    -fx-padding: 12 24 18 24;
+}
+
+/* ---------- Status bar ---------- */
+
+.status {
+    -fx-font-size: 13px;
+    -fx-text-fill: #4b5563;
+}
+
+.hint {
+    -fx-font-size: 12px;
+    -fx-text-fill: #9ca3af;
+}
