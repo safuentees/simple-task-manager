@@ -1,0 +1,8 @@
+target/
+tasks.db
+*.zip
+.DS_Store
+.idea/
+*.iml
+.vscode/
+submission/
